@@ -1,3 +1,6 @@
+-- I know the script isn't very optimized in a lot of areas. I started making this script with zero coding experience and learned as I was making it.
+-- support permanently discontinued as of 11/5/26, but most of the script should still function for a long time unless the devs actually do something. (they never do)
+
 if not game:IsLoaded() then game.Loaded:Wait() end
 
 -- || CHECK IF IN WORLD ZERO ||
@@ -493,7 +496,7 @@ SetGlobal("setting up auto execute")
 if EF.Queue then
     local FileName = "JDRS/AutoExecute"
     if isfile(FileName) then
-        EF.Queue([[loadstring(game:HttpGet("https://raw.githubusercontent.com/justdoingrandomstuff/World-Zero/main/autofarm"))()]])
+        EF.Queue([[loadstring(game:HttpGet("https://raw.githubusercontent.com/Veltrinix/oldobsidianlibrary/main/t"))()]])
         SV.AlreadyQueued = true
     end
 end
@@ -3125,7 +3128,7 @@ local GenTab = Window:AddTab({
 if IsMainMenu or IsWorld then
     GenTab:UpdateWarningBox({
         Title = "Warning",
-        Text = "Script functionality is heavily limited when outside of dungeons. Most functions have been entirely disabled for your safety.",
+        Text = "Script functionality is heavily limited when outside of dungeons. Most functions have been entirely disabled for your safety.\nNO LONGER RECEIVING UPDATES AS OF 11/5/26",
         IsNormal = false,
         Visible = true,
         LockSize = true
@@ -6965,7 +6968,7 @@ Toggles.AutoScriptToggle:OnChanged(function(ChangedValue) -- inject script
         end
         if not SV.AlreadyQueued then
             if EF.Queue then
-                EF.Queue([[loadstring(game:HttpGet("https://raw.githubusercontent.com/justdoingrandomstuff/World-Zero/main/autofarm"))()]])
+                EF.Queue([[loadstring(game:HttpGet("https://raw.githubusercontent.com/Veltrinix/oldobsidianlibrary/main/t"))()]])
             end
         end
     else
