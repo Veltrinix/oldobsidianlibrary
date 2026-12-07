@@ -4853,7 +4853,7 @@ FirstTab:AddSlider("WalkspeedSlider", {
     Callback = function(ChangedValue)
         if SV.CanRequire then
             if not rWalkspeedManager then
-                rWalkspeedManager = require(rWalkspeedManager)
+                rWalkspeedManager = require(WalkspeedManager)
             end
             rWalkspeedManager:SetBaseSpeed(tonumber(ChangedValue))
         end
